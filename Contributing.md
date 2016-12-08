@@ -1,8 +1,9 @@
 ## How to contribute
 
 * Fork the repository
+* Clone to your work space ```git clone https://github.com/[username]/PowervRA.git```
 * Check out the development branch ```git checkout development```
-* Create a new feature branch from development ```git checkout -b feature-my-new-feature ```
+* Create a new feature branch from development ```git checkout -b feature-my-new-feature```
 * Work on your new feature
 * Analyze & create tests
 * Create a pull request
