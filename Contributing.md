@@ -4,7 +4,7 @@
 * Check out the development branch ```git checkout development```
 * Create a new feature branch from development ```git checkout -b feature-my-new-feature ```
 * Work on your new feature
-* Analyze & Create tests
+* Analyze & create tests
 * Create a pull request
 
 ## Guidelines
