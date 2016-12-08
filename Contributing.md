@@ -24,6 +24,6 @@ Pull requests:
 
 When working on your branch you can use the following build tasks to make life easier:
 
-* ```.\build.ps1 -Task Analyze``` to analyze the module with PSScriptAnalyzer. This will tell you if any code is not 
+* ```.\build.ps1 -Task Analyze``` to analyze the module with PSScriptAnalyzer. This will tell you if any code does not meet our standards.
 
 * ```.\build.ps1 -Task UpdateModuleManifest``` will update the module manifest with any new functions that have been added in the feature branch. If you make changes to the module manifest, **please do not commit them** as this could cause conflicts when we come to merge the pull request.
